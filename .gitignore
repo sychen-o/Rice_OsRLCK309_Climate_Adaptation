@@ -1,0 +1,10 @@
+# 忽略所有地理数据和压缩包
+data/rawdata/*.tif
+data/rawdata/*.TIF
+data/rawdata/*.zip
+data/rawdata/*.gz
+
+# 忽略临时文件
+.Rhistory
+.RData
+.DS_Store
